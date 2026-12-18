@@ -6,6 +6,8 @@
 [![GitHub topic: dsh-plugin](https://img.shields.io/badge/github-dsh--plugin-blue)](https://github.com/topics/dsh-plugin)
 ![dsh](https://img.shields.io/badge/dsh-%5E0.3.0--rc.4-blue)
 
+**简体中文** | [English](README.en.md) · [更新日志](CHANGELOG.md) · [反馈问题](https://github.com/Ansellwan/DSH-prompt-polish/issues)
+
 DSH（DeepSeek Harness）输入框提示词打磨插件：在输入框写好草稿后，点击右侧的 ✦ 按钮，插件会用你当前对话选中的模型，把草稿重写成一段清楚、可直接发送的提示词。
 
 ## 功能
