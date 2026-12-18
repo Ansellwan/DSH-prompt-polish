@@ -1,5 +1,8 @@
 # dsh-prompt-polish
 
+[![release](https://img.shields.io/github/v/release/Ansellwan/DSH-prompt-polish?label=release)](https://github.com/Ansellwan/DSH-prompt-polish/releases/latest)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+
 DSH（DeepSeek Harness）输入框提示词打磨插件：在输入框写好草稿后，点击右侧的 ✦ 按钮，插件会用你当前对话选中的模型，把草稿重写成一段清楚、可直接发送的提示词。
 
 ## 功能

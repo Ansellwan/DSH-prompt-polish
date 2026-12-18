@@ -1,6 +1,6 @@
 {
   "name": "dsh-prompt-polish",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "One-click prompt polish for the composer draft, using the session's current model.",
