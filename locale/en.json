@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "title": "Prompt polish",
+    "description": "Rewrite the composer draft with the session's current model in one click: visible assumptions, one-click restore.",
+    "detail": "docs/DETAIL.md"
+  },
+  "button.label": "Polish prompt",
+  "button.tip.ready": "Rewrite the draft with the session's current model to make it clearer",
+  "button.tip.empty": "The draft is empty",
+  "button.tip.slash": "A draft starting with / is a command; it is not rewritten",
+  "button.tip.chips": "The draft contains reference chips or attachments; rewriting is not supported",
+  "button.tip.loading": "Optimizing…",
+  "bar.done": "Optimized with {model}",
+  "bar.assumptions": "{count} assumptions",
+  "bar.assumptions.hide": "Hide assumptions",
+  "bar.assumptions.none": "No assumptions",
+  "bar.clear": "Already clear, no changes needed",
+  "bar.restore": "Restore original",
+  "bar.failed": "Optimization failed: {reason}. Original untouched",
+  "error.noModel": "No model available in this session",
+  "error.timeout": "Timed out (30 seconds)",
+  "error.inFlight": "An optimization is already running",
+  "error.maxTokens": "Output truncated at the token limit",
+  "error.aborted": "Cancelled",
+  "error.emptyDraft": "The draft is empty",
+  "error.badResponse": "Malformed service response",
+  "error.unknown": "Unknown error"
+}

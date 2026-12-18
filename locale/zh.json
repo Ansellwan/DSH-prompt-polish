@@ -1,0 +1,28 @@
+{
+  "meta": {
+    "title": "提示词打磨",
+    "description": "一键用会话当前模型改写输入框草稿：假设可见，一键还原。",
+    "detail": "docs/DETAIL.md"
+  },
+  "button.label": "打磨提示词",
+  "button.tip.ready": "用会话当前模型改写草稿，使其更清晰",
+  "button.tip.empty": "草稿为空，无可优化内容",
+  "button.tip.slash": "以 / 开头的是命令，不做改写",
+  "button.tip.chips": "草稿包含引用芯片或附件，暂不支持改写",
+  "button.tip.loading": "优化中…",
+  "bar.done": "已用 {model} 优化",
+  "bar.assumptions": "基于 {count} 个假设",
+  "bar.assumptions.hide": "收起假设",
+  "bar.assumptions.none": "无假设",
+  "bar.clear": "已经很清晰，无需优化",
+  "bar.restore": "恢复原文",
+  "bar.failed": "优化失败：{reason}。原文未改动",
+  "error.noModel": "当前会话没有可用模型",
+  "error.timeout": "优化超时（30 秒）",
+  "error.inFlight": "已有优化在进行中",
+  "error.maxTokens": "输出超长，已截断",
+  "error.aborted": "已取消",
+  "error.emptyDraft": "草稿为空",
+  "error.badResponse": "服务返回异常",
+  "error.unknown": "未知错误"
+}
