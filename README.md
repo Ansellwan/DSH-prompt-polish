@@ -1,6 +1,8 @@
 # dsh-prompt-polish
 
 [![release](https://img.shields.io/github/v/release/Ansellwan/DSH-prompt-polish?label=release)](https://github.com/Ansellwan/DSH-prompt-polish/releases/latest)
+[![npm version](https://img.shields.io/npm/v/dsh-polish-prompt)](https://www.npmjs.com/package/dsh-polish-prompt)
+[![npm downloads](https://img.shields.io/npm/dm/dsh-polish-prompt)](https://www.npmjs.com/package/dsh-polish-prompt)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
 [![GitHub topic: dsh-plugin](https://img.shields.io/badge/github-dsh--plugin-blue)](https://github.com/topics/dsh-plugin)
@@ -29,10 +31,13 @@ DSH（DeepSeek Harness）输入框提示词打磨插件：在输入框写好草�
 > 要求：DeepSeek Harness 桌面版，dsh ≥ 0.3.0-rc.4。**本插件以桌面版为主**：打磨按钮和结果条都长在输入框（composer）里，需要桌面 UI 才有入口。
 
 ```bash
-# 方式一：GitHub 仓库直装（github: 简写，推荐）
+# 方式一：从 npm 安装（推荐）
+dsh plugin --profile desktop add dsh-polish-prompt
+
+# 方式二：GitHub 仓库直装（github: 简写，无需 npm）
 dsh plugin --profile desktop add github:Ansellwan/DSH-prompt-polish
 
-# 方式二：完整 git 地址同样可行
+# 方式三：完整 git 地址同样可行
 dsh plugin --profile desktop add https://github.com/Ansellwan/DSH-prompt-polish.git
 ```
 

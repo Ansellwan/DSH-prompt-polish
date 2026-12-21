@@ -3,6 +3,8 @@
 **English** | [简体中文](README.md) · [Changelog](CHANGELOG.md) · [Feedback](https://github.com/Ansellwan/DSH-prompt-polish/issues)
 
 [![release](https://img.shields.io/github/v/release/Ansellwan/DSH-prompt-polish?label=release)](https://github.com/Ansellwan/DSH-prompt-polish/releases/latest)
+[![npm version](https://img.shields.io/npm/v/dsh-polish-prompt)](https://www.npmjs.com/package/dsh-polish-prompt)
+[![npm downloads](https://img.shields.io/npm/dm/dsh-polish-prompt)](https://www.npmjs.com/package/dsh-polish-prompt)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
 [![GitHub topic: dsh-plugin](https://img.shields.io/badge/github-dsh--plugin-blue)](https://github.com/topics/dsh-plugin)
@@ -29,10 +31,13 @@ DSH (DeepSeek Harness) composer prompt-polish plugin: after writing a draft in t
 > Requires the DeepSeek Harness desktop app, dsh ≥ 0.3.0-rc.4. **Desktop-first by design**: the polish button and the result bar live inside the composer, so a desktop UI is where they get their entry point.
 
 ```bash
-# Method 1: install straight from the GitHub repo (github: shorthand, recommended)
+# Method 1: install from npm (recommended)
+dsh plugin --profile desktop add dsh-polish-prompt
+
+# Method 2: install straight from the GitHub repo (github: shorthand, no npm needed)
 dsh plugin --profile desktop add github:Ansellwan/DSH-prompt-polish
 
-# Method 2: the full git URL works as well
+# Method 3: the full git URL works as well
 dsh plugin --profile desktop add https://github.com/Ansellwan/DSH-prompt-polish.git
 ```
 
