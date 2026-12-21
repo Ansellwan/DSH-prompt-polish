@@ -1,9 +1,15 @@
 {
-  "name": "dsh-prompt-polish",
+  "name": "dsh-polish-prompt",
   "version": "1.0.1",
-  "private": true,
   "type": "module",
   "description": "One-click prompt polish for the composer draft, using the session's current model.",
+  "license": "Apache-2.0",
+  "author": "Ansellwan (https://github.com/Ansellwan)",
+  "homepage": "https://github.com/Ansellwan/DSH-prompt-polish#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ansellwan/DSH-prompt-polish.git"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
