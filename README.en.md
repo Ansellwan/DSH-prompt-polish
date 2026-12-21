@@ -24,11 +24,19 @@ DSH (DeepSeek Harness) composer prompt-polish plugin: after writing a draft in t
 | --- | --- | --- |
 | ![The polish button at the right end of the composer](docs/button.png) | ![Result bar, collapsed](docs/dock-collapsed.png) | ![Result bar with the assumption list expanded](docs/dock-expanded.png) |
 
-## Install
+## Install (copy and paste)
+
+> Requires the DeepSeek Harness desktop app, dsh ≥ 0.3.0-rc.4. **Desktop-first by design**: the polish button and the result bar live inside the composer, so a desktop UI is where they get their entry point.
 
 ```bash
+# Method 1: install straight from the GitHub repo (github: shorthand, recommended)
 dsh plugin --profile desktop add github:Ansellwan/DSH-prompt-polish
+
+# Method 2: the full git URL works as well
+dsh plugin --profile desktop add https://github.com/Ansellwan/DSH-prompt-polish.git
 ```
+
+After `--profile`, name the profile you want to install into (use `desktop` for the desktop app); a missing name is created automatically.
 
 ## How it differs from similar plugins
 

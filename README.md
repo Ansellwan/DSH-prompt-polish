@@ -24,11 +24,19 @@ DSH（DeepSeek Harness）输入框提示词打磨插件：在输入框写好草�
 | --- | --- | --- |
 | ![输入框右侧的打磨按钮](docs/button.png) | ![结果条收起态](docs/dock-collapsed.png) | ![结果条展开假设列表](docs/dock-expanded.png) |
 
-## 安装
+## 安装（复制即用）
+
+> 要求：DeepSeek Harness 桌面版，dsh ≥ 0.3.0-rc.4。**本插件以桌面版为主**：打磨按钮和结果条都长在输入框（composer）里，需要桌面 UI 才有入口。
 
 ```bash
+# 方式一：GitHub 仓库直装（github: 简写，推荐）
 dsh plugin --profile desktop add github:Ansellwan/DSH-prompt-polish
+
+# 方式二：完整 git 地址同样可行
+dsh plugin --profile desktop add https://github.com/Ansellwan/DSH-prompt-polish.git
 ```
+
+`--profile` 后写你想装进哪个 profile（桌面软件用 `desktop`）；名字不存在会自动创建。
 
 ## 与同类插件的差异
 
