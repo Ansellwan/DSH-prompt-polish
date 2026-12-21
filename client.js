@@ -8,7 +8,7 @@
  * 交互三态与撤销规则见实施文档 §四；禁用规则见 §五（防破坏，不是功能限制）。
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-prompt-polish',
+  id: 'dsh-polish-prompt',
   factory(require) {
     const React = require('react');
     const h = React.createElement;
