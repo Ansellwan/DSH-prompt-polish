@@ -1,6 +1,9 @@
 {
   "name": "dsh-polish-prompt",
   "version": "1.0.3",
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org"
+  },
   "type": "module",
   "description": "One-click prompt polish for the composer draft, using the session's current model.",
   "license": "Apache-2.0",
