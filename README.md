@@ -43,6 +43,8 @@ dsh plugin --profile desktop add https://github.com/Ansellwan/DSH-prompt-polish.
 
 `--profile` 后写你想装进哪个 profile（桌面软件用 `desktop`）；名字不存在会自动创建。
 
+> 包名说明：GitHub 仓库名是 `DSH-prompt-polish`，npm 包名是 `dsh-polish-prompt`（词序不同——npm 上原名 `dsh-prompt-polish` 已被他人占用，故错开）。
+
 ## 与同类插件的差异
 
 现成的同类插件大多只返回纯文本，你看不见模型改了什么。本插件用结构化输出 `{ prompt, assumptions }` 把假设摆到明面上：每一条补全都可展开查看，不满意一键还原。
