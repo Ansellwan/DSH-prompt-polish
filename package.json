@@ -1,6 +1,6 @@
 {
   "name": "dsh-polish-prompt",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "module",
   "description": "One-click prompt polish for the composer draft, using the session's current model.",
   "license": "Apache-2.0",
@@ -34,7 +34,9 @@
     },
     "client": {
       "platform": "web",
-      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
     }
   }
 }
